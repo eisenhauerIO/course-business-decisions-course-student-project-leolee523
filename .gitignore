@@ -29,3 +29,7 @@ Thumbs.db
 dist/
 build/
 *.egg-info/
+
+# Local CFPS microdata
+/data/raw/
+/data/processed/
